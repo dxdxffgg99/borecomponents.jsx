@@ -1,6 +1,7 @@
 # borecomponents.jsx
 
 A collection of React components driven entirely by boredom.
+or maybe React portfolio....?
 
 ## Usage
 
